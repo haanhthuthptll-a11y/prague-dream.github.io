@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thạc sĩ B3 – Thi đầu vào và hồ sơ – Prague Dream</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap">
+<style>
+:root{--bg:#F7FBF8;--surface:#FFFFFF;--tint:#EEF6F0;--note:#FFF4D6;--line:#C5DDCC;--line-strong:#6F8C7A;--fg:#17261E;--muted:#4A5E52;--accent:#14533A;--accent2:#1F7A52;--accent-hover:#0B3524;--green:#14533A;--green-md:#1F7A52;--green-dk:#0B3524;--mint:#C8EBD3;--font:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0E1913;--surface:#14231B;--tint:#17291F;--note:#3B3418;--line:#2C4638;--line-strong:#5F8571;--fg:#E6F2EA;--muted:#A9C0B2;--accent:#8FD4A9;--accent2:#6FC29B;--accent-hover:#C8EBD3;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1913;--surface:#14231B;--tint:#17291F;--note:#3B3418;--line:#2C4638;--line-strong:#5F8571;--fg:#E6F2EA;--muted:#A9C0B2;--accent:#8FD4A9;--accent2:#6FC29B;--accent-hover:#C8EBD3;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover)}
+img,svg{max-width:100%}
+input,textarea{background:var(--surface);color:var(--fg)}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+main,section,div{min-width:0}
+.site-header{background:var(--surface);border-bottom:1px solid var(--line);font-size:14px}
+.nav{max-width:1160px;margin:0 auto;padding:10px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.brand{font-weight:700;font-size:20px;min-height:44px;display:inline-flex;align-items:center}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
+.links>a,.dd-btn{min-height:44px;display:inline-flex;align-items:center;padding:0 2px;font:inherit;color:var(--accent);background:none;border:0;cursor:pointer}
+.dd{position:relative}
+.dd-menu{display:none;position:absolute;top:46px;left:0;z-index:20;width:250px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;flex-direction:column;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.dd.open .dd-menu{display:flex}
+.dd-menu a{padding:10px;min-height:44px;display:flex;align-items:center;border-radius:6px}
+.dd-menu a:hover{background:var(--tint)}
+.links>a.cta-nav{background:var(--green);color:#FFFFFF!important;padding:0 18px!important;border-radius:8px;font-weight:500}
+.copy{align-self:flex-start;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;background:transparent;color:var(--accent);font:inherit;font-weight:500;cursor:pointer;margin-top:8px}
+.copy:hover{background:var(--tint)}
+#lienhe form{display:flex;flex-direction:column;gap:16px}
+#lienhe .f{display:flex;flex-direction:column;gap:6px}
+#lienhe input[type=text],#lienhe input[type=email],#lienhe input[type=url]{height:48px;border:1px solid var(--line-strong);border-radius:8px;padding:0 12px;font:inherit}
+#lienhe textarea{border:1px solid var(--line-strong);border-radius:8px;padding:12px;font:inherit}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border:0;border-radius:8px;background:var(--green);color:#FFFFFF;font:inherit;font-weight:700;cursor:pointer;padding:0 20px}
+.btn2{display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid var(--accent);border-radius:8px;font-weight:500;padding:0 16px}
+.sent{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.sent pre{white-space:pre-wrap;margin:0;font:inherit}
+footer a{text-decoration:underline}
+@media (max-width:720px){
+ .links{width:100%}
+ .nav{position:relative}
+ .dd{position:static}
+ .dd-menu{left:16px;right:16px;width:auto}
+ h1{font-size:30px!important;line-height:1.25!important}
+ h2{font-size:24px!important}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+h2{color:var(--accent);font-size:28px;margin:0 0 16px}h3{font-size:20px;margin:0 0 10px}p{margin:0 0 10px}ul{margin:0;padding-left:20px}li{margin-bottom:6px}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top}th{background:var(--tint)}.pr{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;white-space:pre-wrap;margin-bottom:12px}.box{background:var(--tint);border-radius:16px;padding:28px}.card{border:1px solid var(--line);border-radius:12px;padding:24px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.tw{overflow-x:auto}</style>
+</head>
+<body>
+<header class="site-header"><nav class="nav" aria-label="Menu chính"><a class="brand" href="index.html">Prague Dream</a><div class="links">
+<a href="index.html">Trang chủ</a>
+<div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Học tập ▾</button><div class="dd-menu"><a href="cu-nhan.html">Bậc cử nhân</a><a href="thac-si.html">Bậc thạc sĩ</a><a href="tien-si.html">Nghiên cứu sinh tiến sĩ</a><a href="bang-tuong-duong.html">Bằng cấp tương đương</a></div></div><div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Visa ▾</button><div class="dd-menu"><a href="visa-dat-lich.html">Đặt lịch không mất phí</a><a href="visa-ho-so.html">Chuẩn bị hồ sơ</a><a href="visa-theo-doi.html">Theo dõi hồ sơ</a></div></div><div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Việc làm ▾</button><div class="dd-menu"><a href="viec-lam.html">Các trang tìm việc</a><a href="viec-lam-cv.html">Cách làm CV</a><a href="viec-lam-thu.html">Viết thư giới thiệu</a><a href="viec-lam-thuong-hieu.html">Thương hiệu cá nhân</a></div></div>
+<a href="huong-dan.html">Hướng dẫn chi tiết</a><a href="sinh-vien.html">Sinh viên nổi bật</a><a class="cta-nav" href="#lienhe">Nhận tư vấn</a></div></nav></header>
+<div style="background: var(--green); color: #FFFFFF"><div style="max-width: 1160px; margin: 0 auto; padding: 48px 24px"><a href="thac-si.html" style="color: #C8EBD3; display: inline-block; min-height: 44px">← Bậc thạc sĩ</a><h1 style="margin: 0; font-size: 40px">Thi đầu vào, bài luận, thư giới thiệu và phỏng vấn</h1></div></div>
+<main style="max-width: 1160px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 48px">
+<section><h2>1. Các hình thức tuyển sinh phổ biến</h2><div class="tw"><table><tr><th>Hình thức</th><th>Nội dung cần giải thích</th></tr><tr><td>Entrance Examination</td><td>Thi kiến thức chuyên ngành</td></tr><tr><td>Academic Assessment</td><td>Đánh giá bảng điểm và nền tảng học thuật</td></tr><tr><td>Admission Interview</td><td>Phỏng vấn tuyển sinh</td></tr><tr><td>Motivation Letter</td><td>Thư động lực</td></tr><tr><td>Statement of Purpose</td><td>Mục tiêu học tập và nghề nghiệp</td></tr><tr><td>Research Proposal</td><td>Đề xuất nghiên cứu nếu được yêu cầu</td></tr><tr><td>Academic Essay</td><td>Bài luận học thuật</td></tr><tr><td>Portfolio</td><td>Hồ sơ dự án, tác phẩm</td></tr><tr><td>GMAT/GRE</td><td>Bài thi chuẩn hóa nếu chương trình yêu cầu</td></tr><tr><td>Case Study</td><td>Phân tích tình huống</td></tr><tr><td>Language Certificate</td><td>Chứng chỉ ngoại ngữ</td></tr><tr><td>Admission without examination</td><td>Xét tuyển không cần thi</td></tr></table></div></section>
+<section class="box"><h2>2. Kiến thức cần ôn theo từng nhóm ngành</h2><div class="tw"><table><tr><th>Ngành thạc sĩ</th><th>Kiến thức tham khảo</th></tr><tr><td>Economics</td><td>Microeconomics, Macroeconomics, Econometrics</td></tr><tr><td>Finance</td><td>Corporate Finance, Accounting, Statistics</td></tr><tr><td>Management</td><td>Strategy, Marketing, Organizational Behaviour</td></tr><tr><td>Business Analytics</td><td>Statistics, SQL, Python, Mathematics</td></tr><tr><td>Supply Chain</td><td>Operations Management, Logistics, Optimization</td></tr><tr><td>International Relations</td><td>Political Theory, International Economics</td></tr><tr><td>Public Policy</td><td>Economics, Policy Analysis, Research Methods</td></tr><tr><td>Computer Science</td><td>Algorithms, Programming, Data Structures</td></tr><tr><td>Artificial Intelligence</td><td>Linear Algebra, Probability, Machine Learning</td></tr><tr><td>Engineering</td><td>Toán và kiến thức kỹ thuật chuyên ngành</td></tr></table></div></section>
+<section><h2>3. Dùng AI phân tích yêu cầu tuyển sinh</h2><h3>Prompt 01 – Kiểm tra khả năng đáp ứng điều kiện đầu vào</h3><div class="pr">Tôi đã hoặc sắp tốt nghiệp chương trình cử nhân [tên ngành] tại [tên trường]. Tôi muốn đăng ký chương trình thạc sĩ [tên chương trình].
+
+Đây là bảng điểm, danh sách môn học và đường dẫn tuyển sinh chính thức của chương trình.
+
+Hãy so sánh nền tảng học thuật của tôi với yêu cầu đầu vào, xác định kiến thức còn thiếu, các điều kiện tôi đã đáp ứng và những điều kiện cần xác nhận với phòng tuyển sinh. Không tự suy đoán khả năng trúng tuyển.</div><h3>Prompt 02 – Ôn thi kiến thức chuyên ngành</h3><div class="pr">Hãy đóng vai giảng viên phụ trách kỳ thi đầu vào thạc sĩ ngành [tên ngành]. Dựa trên đề thi mẫu và danh sách chủ đề chính thức, hãy xây dựng kế hoạch ôn tập trong 8 tuần.
+
+Chia nội dung theo từng chủ đề, giải thích lý thuyết, tạo bài tập thực hành và bài thi thử. Đánh giá những kiến thức tôi còn yếu sau mỗi tuần.</div></section>
+<section class="box"><h2>4. Nguồn tài liệu học tập và ôn thi</h2><div class="tw"><table><tr><th>Nguồn</th><th>Nội dung</th></tr><tr><td>Website từng khoa</td><td>Đề thi mẫu, danh mục kiến thức</td></tr><tr><td>MIT OpenCourseWare</td><td>Kinh tế, kỹ thuật, toán, CNTT</td></tr><tr><td>Coursera</td><td>Các khóa học chuyên ngành</td></tr><tr><td>edX</td><td>Khóa học đại học quốc tế</td></tr><tr><td>OpenStax</td><td>Giáo trình miễn phí</td></tr><tr><td>Khan Academy</td><td>Toán, thống kê, kinh tế</td></tr><tr><td>Google Scholar</td><td>Bài báo nghiên cứu</td></tr><tr><td>SSRN</td><td>Nghiên cứu kinh tế, tài chính, xã hội</td></tr><tr><td>arXiv</td><td>Toán, vật lý, CNTT</td></tr><tr><td>Theses.cz</td><td>Tra cứu luận văn tại Séc</td></tr><tr><td>Knihovny.cz</td><td>Tra cứu tài liệu thư viện</td></tr></table></div></section>
+<section><h2>5. Viết Statement of Purpose và Motivation Letter</h2><p>Đối với thạc sĩ, bài luận cần thể hiện sự liên kết giữa nền tảng cử nhân, kinh nghiệm thực tế và mục tiêu nghề nghiệp.</p><ol style="margin:0;padding-left:22px"><li><b>Academic background</b><br>Ngành cử nhân, kiến thức đã học và những môn học có liên quan.</li><li><b>Academic interests</b><br>Lĩnh vực chuyên môn muốn nghiên cứu sâu hơn.</li><li><b>Professional experience</b><br>Kinh nghiệm làm việc, thực tập, dự án và thành tích.</li><li><b>Why this programme?</b><br>Giải thích sự phù hợp với các môn học, giảng viên, định hướng đào tạo.</li><li><b>Career objectives</b><br>Mục tiêu nghề nghiệp trong 3–5 năm tới.</li><li><b>Your contribution</b><br>Những kiến thức, kinh nghiệm và giá trị có thể đóng góp cho cộng đồng học thuật.</li></ol></section>
+<section class="box"><h2>6. CV học thuật và CV chuyên nghiệp</h2><div class="grid"><div class="card"><h3>Academic CV</h3><p>Phù hợp với định hướng nghiên cứu</p><ul><li>EDUCATION</li><li>RESEARCH INTERESTS</li><li>BACHELOR'S THESIS</li><li>PUBLICATIONS &amp; PROJECTS</li><li>RESEARCH SKILLS</li><li>AWARDS &amp; LANGUAGES</li></ul></div><div class="card"><h3>Professional CV</h3><p>Phù hợp với định hướng nghề nghiệp</p><ul><li>PROFESSIONAL SUMMARY</li><li>EDUCATION</li><li>WORK EXPERIENCE</li><li>BUSINESS PROJECTS</li><li>TECHNICAL SKILLS</li><li>CERTIFICATES &amp; LANGUAGES</li></ul></div></div><p style="margin-top:12px">Prague Dream có thể cung cấp mẫu Word miễn phí, hãy liên hệ với chúng mình nhé.</p></section>
+<section><h2>7. Thư giới thiệu – Letter of Recommendation</h2><p>Chọn người giới thiệu phù hợp: giảng viên hướng dẫn luận văn cử nhân, giảng viên chuyên ngành, quản lý trực tiếp hoặc người hướng dẫn dự án.</p><p>Thư nên tập trung vào năng lực học thuật, tư duy phân tích, khả năng nghiên cứu, tinh thần trách nhiệm và sự phù hợp với chương trình thạc sĩ.</p><h3>Mẫu email xin thư giới thiệu</h3><div class="pr">Dear Professor [Name],
+
+I hope you are doing well.
+
+I am currently preparing my application for the Master's programme in [Programme Name] at [University Name], and I would like to ask whether you would be willing to provide a letter of recommendation in support of my application.
+
+I particularly valued the knowledge and experience I gained during your course in [Course Name], which contributed to my interest in pursuing further studies in this field.
+
+The application deadline is [Date]. I would be happy to provide my CV, academic transcript, motivation letter and further information about the programme.
+
+Thank you very much for considering my request.
+
+Kind regards,
+[Full Name]</div></section>
+<section class="box"><h2>8. Luyện phỏng vấn thạc sĩ cùng AI</h2><div class="tw"><table><tr><th>Nhóm câu hỏi</th><th>Câu hỏi mẫu</th></tr><tr><td>Động lực</td><td>Why have you decided to pursue a Master's degree?</td></tr><tr><td>Nền tảng học thuật</td><td>How has your Bachelor's degree prepared you for this programme?</td></tr><tr><td>Chuyên ngành</td><td>Which academic theories are most relevant to your field?</td></tr><tr><td>Luận văn</td><td>Could you explain your Bachelor's thesis and its main findings?</td></tr><tr><td>Phương pháp nghiên cứu</td><td>What research methods have you used?</td></tr><tr><td>Tư duy phản biện</td><td>What are the limitations of your previous research?</td></tr><tr><td>Chuyển ngành</td><td>Why are you changing your academic field?</td></tr><tr><td>Nghề nghiệp</td><td>How will this programme contribute to your career goals?</td></tr><tr><td>Chọn trường</td><td>Which courses in our programme interest you most?</td></tr></table></div><div style="margin-top:20px"><h3>Prompt luyện phỏng vấn thạc sĩ</h3><div class="pr">Hãy đóng vai thành viên hội đồng tuyển sinh thạc sĩ ngành [tên ngành] tại [tên trường]. Phỏng vấn tôi bằng tiếng Anh hoặc tiếng Séc. Tập trung vào kiến thức chuyên môn, luận văn cử nhân, phương pháp nghiên cứu, kinh nghiệm làm việc và mục tiêu nghề nghiệp.
+
+Mỗi lần chỉ hỏi một câu. Đặt câu hỏi phản biện dựa trên câu trả lời của tôi. Sau khi hoàn thành 15 câu hỏi, hãy đánh giá năng lực và đề xuất những nội dung tôi cần cải thiện.</div></div></section>
+</main>
+<section id="lienhe" style="background:var(--bg)"><div style="max-width:720px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-size:32px;color:var(--accent)">Nhận tư vấn</h2>
+<p style="margin:0;font-weight:500">Hãy viết yêu cầu, mong muốn, và ngân sách tài chính cụ thể nhất để mình có thể cung cấp lộ trình phù hợp!</p>
+<form id="cform" novalidate>
+<label class="f" for="c-name">Tên<input id="c-name" type="text" autocomplete="name"></label>
+<label class="f" for="c-mail">Email<input id="c-mail" type="email" autocomplete="email"></label>
+<label class="f" for="c-link">Link mạng xã hội (không bắt buộc)<input id="c-link" type="url"></label>
+<label class="f" for="c-msg">Bạn cần tư vấn chi tiết như thế nào?<textarea id="c-msg" rows="5"></textarea></label>
+<label style="display:flex;gap:10px;align-items:center;min-height:44px;font-size:14px"><input id="c-ok" type="checkbox" style="width:20px;height:20px;flex-shrink:0">Tôi đồng ý để Prague Dream xử lý thông tin này nhằm liên hệ tư vấn.</label>
+<p id="c-err" role="alert" style="margin:0;color:#C0392B;font-weight:500" hidden></p>
+<button class="btn" type="submit">Chuẩn bị nội dung gửi</button>
+</form>
+<div id="c-sent" class="sent" hidden><b>Nội dung đã sẵn sàng.</b><p style="margin:0">Gửi đến <b>haanhthu0501@gmail.com</b> qua email, hoặc dùng biểu mẫu Google Form bên dưới. Trang web chưa tự gửi thư thay bạn.</p><pre id="c-pre"></pre><button type="button" class="copy" id="c-copy">Sao chép nội dung</button><a class="btn2" id="c-mailto" href="#">Mở ứng dụng email</a></div>
+<a class="btn2" href="https://docs.google.com/forms/d/e/1FAIpQLScyuX-LD4riVy7MfMdv9Lo9D4_wIVWwagjWfYbU4mwkQnOuCA/viewform" target="_blank" rel="noopener">Điền biểu mẫu Google Form</a>
+<p style="margin:0;font-size:13px;color:var(--muted)">Thông tin gửi về haanhthu0501@gmail.com.</p>
+</div></section>
+<footer style="background:var(--green-dk);color:#D9EDE0"><div style="max-width:1160px;margin:0 auto;padding:48px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px">
+<div><div style="font-weight:700;font-size:20px;color:#FFFFFF">Prague Dream</div><div>Đồng hành du học Cộng hòa Séc</div></div>
+<div><div style="font-weight:700;color:#FFFFFF">Liên hệ</div>
+<div><a href="https://www.facebook.com/profile.php?id=100090745718196" target="_blank" rel="noopener" style="color:#D9EDE0">Facebook Page</a></div>
+<div><a href="https://www.facebook.com/" target="_blank" rel="noopener" style="color:#D9EDE0">Facebook cá nhân</a></div>
+<div>Điện thoại: 770 636 474</div><div>Email: haanhthu0501@gmail.com</div></div>
+<div><div style="font-weight:700;color:#FFFFFF">Thông tin</div><div>Chính sách bảo mật</div></div>
+</div></footer>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+$$('.dd-btn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=d.classList.contains('open');$$('.dd').forEach(function(x){x.classList.remove('open');$('.dd-btn',x).setAttribute('aria-expanded','false')});if(!o){d.classList.add('open');b.setAttribute('aria-expanded','true')}})});
+document.addEventListener('click',function(){$$('.dd').forEach(function(x){x.classList.remove('open');$('.dd-btn',x).setAttribute('aria-expanded','false')})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')$$('.dd').forEach(function(x){x.classList.remove('open')})});
+function copyText(t,btn){var done=function(){var o=btn.textContent;btn.textContent='Đã sao chép';setTimeout(function(){btn.textContent=o},1800)};
+ function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(ta)}
+ try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}}
+$$('.pr,.mail').forEach(function(b){var btn=document.createElement('button');btn.type='button';btn.className='copy';btn.textContent='Sao chép';b.appendChild(btn);btn.addEventListener('click',function(){var c=b.cloneNode(true);var x=c.querySelector('.copy');if(x)x.remove();copyText(c.innerText||c.textContent,btn)})});
+var f=$('#cform');if(f){f.addEventListener('submit',function(e){e.preventDefault();var n=$('#c-name').value.trim(),m=$('#c-mail').value.trim(),l=$('#c-link').value.trim(),t=$('#c-msg').value.trim(),err=$('#c-err');
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)||!t){err.textContent='Hãy nhập tên, email hợp lệ và nội dung cần tư vấn.';err.hidden=false;return}
+ if(!$('#c-ok').checked){err.textContent='Hãy đồng ý để Prague Dream xử lý thông tin liên hệ.';err.hidden=false;return}
+ err.hidden=true;var body='Tên: '+n+'\nEmail: '+m+'\nMạng xã hội: '+(l||'Không có')+'\n\nNội dung cần tư vấn:\n'+t;
+ $('#c-pre').textContent=body;$('#c-mailto').href='mailto:haanhthu0501@gmail.com?subject='+encodeURIComponent('Yêu cầu tư vấn từ '+n)+'&body='+encodeURIComponent(body);$('#c-sent').hidden=false;
+ $('#c-copy').onclick=function(){copyText(body,$('#c-copy'))}})}
+var G=window.__logic;if(G){var C=new G();var out=$('[data-prompt]');
+ var render=function(){var v=C.renderVals();out.textContent=v.prompt};
+ $$('[data-k]').forEach(function(el){var k=el.getAttribute('data-k');el.value=C.state[k]||'';el.addEventListener('input',function(){var o={};o[k]=el.value;C.state[k]=el.value;render()})});render()}
+})();
+</script>
+</body>
+</html>

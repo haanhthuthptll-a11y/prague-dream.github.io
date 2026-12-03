@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thi đầu vào – Prague Dream</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap">
+<style>
+:root{--bg:#F7FBF8;--surface:#FFFFFF;--tint:#EEF6F0;--note:#FFF4D6;--line:#C5DDCC;--line-strong:#6F8C7A;--fg:#17261E;--muted:#4A5E52;--accent:#14533A;--accent2:#1F7A52;--accent-hover:#0B3524;--green:#14533A;--green-md:#1F7A52;--green-dk:#0B3524;--mint:#C8EBD3;--font:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0E1913;--surface:#14231B;--tint:#17291F;--note:#3B3418;--line:#2C4638;--line-strong:#5F8571;--fg:#E6F2EA;--muted:#A9C0B2;--accent:#8FD4A9;--accent2:#6FC29B;--accent-hover:#C8EBD3;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1913;--surface:#14231B;--tint:#17291F;--note:#3B3418;--line:#2C4638;--line-strong:#5F8571;--fg:#E6F2EA;--muted:#A9C0B2;--accent:#8FD4A9;--accent2:#6FC29B;--accent-hover:#C8EBD3;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent-hover)}
+img,svg{max-width:100%}
+input,textarea{background:var(--surface);color:var(--fg)}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+main,section,div{min-width:0}
+.site-header{background:var(--surface);border-bottom:1px solid var(--line);font-size:14px}
+.nav{max-width:1160px;margin:0 auto;padding:10px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.brand{font-weight:700;font-size:20px;min-height:44px;display:inline-flex;align-items:center}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
+.links>a,.dd-btn{min-height:44px;display:inline-flex;align-items:center;padding:0 2px;font:inherit;color:var(--accent);background:none;border:0;cursor:pointer}
+.dd{position:relative}
+.dd-menu{display:none;position:absolute;top:46px;left:0;z-index:20;width:250px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;flex-direction:column;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.dd.open .dd-menu{display:flex}
+.dd-menu a{padding:10px;min-height:44px;display:flex;align-items:center;border-radius:6px}
+.dd-menu a:hover{background:var(--tint)}
+.links>a.cta-nav{background:var(--green);color:#FFFFFF!important;padding:0 18px!important;border-radius:8px;font-weight:500}
+.copy{align-self:flex-start;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;background:transparent;color:var(--accent);font:inherit;font-weight:500;cursor:pointer;margin-top:8px}
+.copy:hover{background:var(--tint)}
+#lienhe form{display:flex;flex-direction:column;gap:16px}
+#lienhe .f{display:flex;flex-direction:column;gap:6px}
+#lienhe input[type=text],#lienhe input[type=email],#lienhe input[type=url]{height:48px;border:1px solid var(--line-strong);border-radius:8px;padding:0 12px;font:inherit}
+#lienhe textarea{border:1px solid var(--line-strong);border-radius:8px;padding:12px;font:inherit}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border:0;border-radius:8px;background:var(--green);color:#FFFFFF;font:inherit;font-weight:700;cursor:pointer;padding:0 20px}
+.btn2{display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid var(--accent);border-radius:8px;font-weight:500;padding:0 16px}
+.sent{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.sent pre{white-space:pre-wrap;margin:0;font:inherit}
+footer a{text-decoration:underline}
+@media (max-width:720px){
+ .links{width:100%}
+ .nav{position:relative}
+ .dd{position:static}
+ .dd-menu{left:16px;right:16px;width:auto}
+ h1{font-size:30px!important;line-height:1.25!important}
+ h2{font-size:24px!important}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+h2{color:var(--accent);font-size:28px;margin:0}h3{font-size:18px;margin:0}p{margin:0}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top}th{background:var(--tint)}.sec{display:flex;flex-direction:column;gap:16px}.note{background:var(--note);border-radius:8px;padding:14px}.pr{background:var(--tint);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px}</style>
+</head>
+<body>
+<header class="site-header"><nav class="nav" aria-label="Menu chính"><a class="brand" href="index.html">Prague Dream</a><div class="links">
+<a href="index.html">Trang chủ</a>
+<div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Học tập ▾</button><div class="dd-menu"><a href="cu-nhan.html">Bậc cử nhân</a><a href="thac-si.html">Bậc thạc sĩ</a><a href="tien-si.html">Nghiên cứu sinh tiến sĩ</a><a href="bang-tuong-duong.html">Bằng cấp tương đương</a></div></div><div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Visa ▾</button><div class="dd-menu"><a href="visa-dat-lich.html">Đặt lịch không mất phí</a><a href="visa-ho-so.html">Chuẩn bị hồ sơ</a><a href="visa-theo-doi.html">Theo dõi hồ sơ</a></div></div><div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Việc làm ▾</button><div class="dd-menu"><a href="viec-lam.html">Các trang tìm việc</a><a href="viec-lam-cv.html">Cách làm CV</a><a href="viec-lam-thu.html">Viết thư giới thiệu</a><a href="viec-lam-thuong-hieu.html">Thương hiệu cá nhân</a></div></div>
+<a href="huong-dan.html">Hướng dẫn chi tiết</a><a href="sinh-vien.html">Sinh viên nổi bật</a><a class="cta-nav" href="#lienhe">Nhận tư vấn</a></div></nav></header>
+<div style="background: var(--green); color: #FFFFFF"><div style="max-width: 1160px; margin: 0 auto; padding: 48px 24px"><a href="cu-nhan.html" style="color: #C8EBD3; display: inline-block; min-height: 44px">← Bậc cử nhân</a><h1 style="margin: 0; font-size: 40px">Thi đầu vào</h1></div></div>
+<main style="max-width: 1160px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 64px">
+
+<section class="sec"><h2>1. Các hình thức tuyển sinh</h2>
+<div style="overflow-x: auto"><table>
+<tr><th>Hình thức</th><th>Nội dung</th></tr>
+<tr><td>Přijímací zkouška / entrance exam</td><td>Kỳ thi tuyển sinh do trường tổ chức</td></tr>
+<tr><td>SCIO – OSP</td><td>Bài thi năng lực học tập tổng quát</td></tr>
+<tr><td>SCIO – ZSV</td><td>Bài thi kiến thức khoa học xã hội</td></tr>
+<tr><td>SCIO – MAT</td><td>Bài thi toán</td></tr>
+<tr><td>TSP</td><td>Bài thi năng lực học tập của Masaryk University</td></tr>
+<tr><td>Talentová zkouška / talent test</td><td>Bài thi năng khiếu</td></tr>
+<tr><td>Motivační pohovor / motivation interview</td><td>Phỏng vấn động lực</td></tr>
+<tr><td>Motivační dopis / motivation letter</td><td>Thư động lực</td></tr>
+<tr><td>Portfolio</td><td>Hồ sơ năng lực, tác phẩm</td></tr>
+<tr><td>Bez přijímací zkoušky / without an entrance exam</td><td>Tuyển sinh không cần thi hoặc được miễn thi</td></tr>
+</table></div>
+<p class="note">Không phải trường nào cũng chấp nhận SCIO, và mỗi khoa có thể quy định bài thi, kỳ thi và ngưỡng điểm khác nhau.</p></section>
+
+<section class="sec"><h2>2. Dùng AI kiểm tra website trường</h2>
+<div class="pr"><h3>Câu lệnh 1: Phân tích yêu cầu thi đầu vào</h3><p>Tôi muốn đăng ký chương trình [tên ngành] tại [tên trường, tên khoa] cho năm học [năm học]. Website: [đường dẫn]. Hãy kiểm tra điều kiện tuyển sinh, môn thi, cấu trúc đề, thời gian, cách tính điểm, điều kiện miễn thi, tài liệu ôn tập, đề mẫu và hạn đăng ký. Trình bày bằng tiếng Việt, giữ thuật ngữ tiếng Séc và dẫn nguồn chính thức. Ghi rõ thông tin chưa được công bố.</p></div>
+<div class="pr"><h3>Câu lệnh 2: Kế hoạch ôn thi</h3><p>Tôi còn [số tuần] tuần trước kỳ thi đầu vào ngành [tên ngành]. Đây là đề thi mẫu và danh sách kiến thức: [tài liệu]. Hãy phân tích đề, xác định kiến thức cần học, mức độ khó và lập lịch theo tuần gồm lý thuyết, bài tập, từ vựng tiếng Séc chuyên ngành và bài kiểm tra đánh giá.</p></div>
+<div class="pr"><h3>Câu lệnh 3: Tạo đề thi thử</h3><p>Dựa trên đề thi mẫu tôi cung cấp, hãy tạo đề thi thử mới có cấu trúc, dạng câu hỏi và độ khó tương tự. Không sao chép nguyên văn đề gốc. Sử dụng tiếng Séc. Chỉ cung cấp đáp án và giải thích bằng tiếng Việt sau khi tôi hoàn thành bài thi.</p></div></section>
+
+<section class="sec"><h2>3. Các trang tải tài liệu ôn thi</h2>
+<h3>Các trang tiếng Séc</h3>
+<div style="overflow-x: auto"><table>
+<tr><th>Nguồn</th><th>Nội dung</th><th>Chi phí</th></tr>
+<tr><td>Website từng khoa</td><td>Đề mẫu, kiến thức tuyển sinh</td><td>Thường miễn phí</td></tr>
+<tr><td>SCIO</td><td>Thi thử và luyện thi SCIO</td><td>Miễn phí / trả phí</td></tr>
+<tr><td>Masaryk University</td><td>Thông tin, tài liệu TSP</td><td>Có tài liệu miễn phí</td></tr>
+<tr><td>Matematika.cz</td><td>Kiến thức toán bằng tiếng Séc</td><td>Miễn phí</td></tr>
+<tr><td>Khan Academy</td><td>Toán, khoa học</td><td>Miễn phí</td></tr>
+<tr><td>Umíme to</td><td>Bài tập bằng tiếng Séc</td><td>Miễn phí / trả phí</td></tr>
+<tr><td>Isibalo</td><td>Video toán, vật lý, hóa học</td><td>Miễn phí / trả phí</td></tr>
+<tr><td>ÚJOP UK</td><td>Tiếng Séc và khóa dự bị</td><td>Chủ yếu trả phí</td></tr>
+<tr><td>Kosmas</td><td>Sách luyện thi</td><td>Trả phí</td></tr>
+<tr><td>Knihy Dobrovský</td><td>Sách giáo khoa, luyện thi</td><td>Trả phí</td></tr>
+<tr><td>Trh knih</td><td>Sách cũ</td><td>Trả phí</td></tr>
+<tr><td>Knihovny.cz</td><td>Tra cứu sách tại thư viện Séc</td><td>[Tùy thư viện]</td></tr>
+</table></div>
+<h3>Các trang tiếng Anh</h3>
+<h3 style="font-weight:500">Sách chuyên ngành, giáo trình và sách văn học (ebook)</h3><div style="overflow-x: auto"><table><tr><th>Tên nền tảng</th><th>Loại tài liệu</th><th>Điểm nổi bật và định dạng</th></tr><tr><td>OpenStax</td><td>Giáo trình đại học (Kinh tế, Kinh doanh, Khoa học, Toán, Tâm lý...)</td><td>Bản quyền mở (miễn phí 100%) do Đại học Rice (Mỹ) phát hành; định dạng PDF chất lượng cao.</td></tr><tr><td>Project Gutenberg</td><td>Sách văn học kinh điển tiếng Anh (hết hạn bản quyền)</td><td>Hơn 70.000 đầu sách; hỗ trợ nhiều định dạng (PDF, EPUB, Kindle) giúp luyện kỹ năng đọc.</td></tr><tr><td>Open Library (Internet Archive)</td><td>Sách học thuật, sách tham khảo và văn học</td><td>Cho phép mượn, đọc trực tuyến hoặc tải hàng triệu đầu sách từ các thư viện trên thế giới.</td></tr><tr><td>BookBub</td><td>Sách điện tử (tiểu thuyết và phi hư cấu)</td><td>Tổng hợp các đầu sách bản quyền từ nhà xuất bản lớn đang miễn phí hoặc giảm giá sâu mỗi ngày.</td></tr></table></div>
+<h3 style="font-weight:500">Bài báo khoa học và tài liệu nghiên cứu / luận văn</h3><div style="overflow-x: auto"><table><tr><th>Tên nền tảng</th><th>Loại tài liệu</th><th>Điểm nổi bật và mẹo sử dụng</th></tr><tr><td>Google Scholar</td><td>Bài báo khoa học, luận văn, sách học thuật</td><td>Công cụ tìm kiếm phổ biến nhất. Nhìn sang cột bên phải, nhấn vào [PDF] hoặc [HTML] để tải miễn phí.</td></tr><tr><td>Ocean of Papers</td><td>Bài báo khoa học đa ngành</td><td>Tích hợp 6 cơ sở dữ liệu lớn (OpenAlex, PubMed, arXiv...), tự động gắn link tải PDF hợp pháp không cần tài khoản.</td></tr><tr><td>Unpaywall (tiện ích trình duyệt)</td><td>Bài báo nghiên cứu bị khóa phí (paywall)</td><td>Tự động quét trang tạp chí đang xem và hiện nút màu xanh nếu tìm thấy bản PDF miễn phí hợp pháp.</td></tr><tr><td>DOAJ</td><td>Tạp chí khoa học truy cập mở</td><td>Danh bạ các tạp chí uy tín đã qua bình duyệt (peer-reviewed), tải toàn văn miễn phí.</td></tr><tr><td>SSRN và arXiv</td><td>Bản thảo nghiên cứu (preprints)</td><td>SSRN: Kinh tế, Luật, Kinh doanh, Xã hội. arXiv: Khoa học máy tính, Toán, Lý, AI.</td></tr><tr><td>ResearchGate</td><td>Bài nghiên cứu, công bố khoa học</td><td>Mạng xã hội của giới nghiên cứu; có thể tải bản PDF do tác giả tự đăng hoặc nhắn tin trực tiếp để xin bài.</td></tr></table></div></section>
+
+<section class="sec"><h2>4. Hướng dẫn viết bài luận và thư động lực</h2>
+<h3>Phân biệt các loại bài viết</h3>
+<div style="overflow-x: auto"><table>
+<tr><th>Loại bài viết</th><th>Mục đích</th></tr>
+<tr><td>Motivation Letter</td><td>Giải thích lý do lựa chọn ngành và trường</td></tr>
+<tr><td>Personal Statement</td><td>Trình bày bản thân, trải nghiệm và định hướng</td></tr>
+<tr><td>Academic Essay</td><td>Đánh giá tư duy học thuật, lập luận</td></tr>
+<tr><td>Statement of Purpose</td><td>Trình bày mục tiêu học tập và nghề nghiệp</td></tr>
+</table></div>
+<h3>Cấu trúc thư động lực đề xuất</h3>
+<div style="overflow-x: auto"><table>
+<tr><th>Đoạn</th><th>Nội dung</th></tr>
+<tr><td>1. Introduction</td><td>Bạn là ai, đăng ký chương trình nào?</td></tr>
+<tr><td>2. Academic background</td><td>Nền tảng học tập liên quan</td></tr>
+<tr><td>3. Motivation</td><td>Vì sao chọn ngành học này?</td></tr>
+<tr><td>4. University fit</td><td>Vì sao chọn trường và chương trình cụ thể?</td></tr>
+<tr><td>5. Experiences</td><td>Dự án, hoạt động và thành tích liên quan</td></tr>
+<tr><td>6. Future goals</td><td>Mục tiêu sau tốt nghiệp</td></tr>
+<tr><td>7. Conclusion</td><td>Khẳng định động lực và sự phù hợp</td></tr>
+</table></div>
+<div class="pr"><h3>Câu lệnh hỗ trợ viết thư động lực</h3><p>Hãy đóng vai chuyên viên tuyển sinh của [tên trường]. Dựa vào thông tin cá nhân, kinh nghiệm và chương trình học mà tôi cung cấp, hãy giúp tôi xây dựng dàn ý thư động lực. Đặt câu hỏi nếu thiếu thông tin. Không bịa đặt thành tích hoặc kinh nghiệm. Sau khi tôi viết bản nháp, hãy đánh giá tính thuyết phục, sự phù hợp với ngành học, cấu trúc và ngữ pháp.</p></div>
+<div class="pr"><h3>Mẫu thư động lực</h3><p style="white-space: pre-wrap">Dear Admission Committee,
+
+My name is [Name Redacted]. I’m a student from [Location Redacted], Vietnam. It is a great pleasure for me to make this video for sharing my experience as well as my sincere interest to enroll in the Bachelor of Business Administration program at Prague University of Economics and Business. I believe that studying at this top public university in the Czech Republic will be a great asset for my future career aspirations.
+
+During the lockdown period due to Covid 19 pandemic, my generation, [Generation Redacted], was the one that had been considerably affected, especially in education and living standard. We witnessed how our parents' careers were interrupted because of the stagnation of the global economy, and how people have suffered from the period of high inflation, dissolution of small and big businesses. In those years of lockdown, I have participated in an online entrepreneur club at my high school to see if I can bring about any positive changes for society. From that club, I was aware that basic principles of business administration play a crucial role in maintaining the sustainability of enterprises within specific periods. And thanks to that, the economy, political and social systems will be improved. This is why I decided to continue my higher education in this field of study. Without a doubt, a Bachelor’s degree in business administration will not only provide me with a solid foundation in education but also let me contribute my effort to the development of society.
+
+Prague University of Economics and Business stands out as a leading institution to me for several reasons. First and foremost, I am highly impressed by the prestigious reputation of the university in Central Europe as well as its modern learning facility, high quality lectures and dedicated professors. Along with that, courses such as Economics, Mathematics for Economists, Management, Marketing, Principles of Business Strategy, Finance, etc, align perfectly with my educational goals. I am also excited about the opportunity to enroll in an ERASMUS exchange study trip or traineeship abroad during my university years in order to gain practical experience, invaluable knowledge and a memorable journey in Europe. Additionally, what I appreciate the most when studying at Prague University of Economics and Business is its international environment. I will be able to interact with students from various cultural backgrounds if I have a chance to study here. Exposure to the international community and friendship will not only broaden my points of view in different phenomena, but also enrich my skills to adapt with the business world in a globalization era.
+
+Finally, I am confident that the academic journey at Prague University of Economics and Business will equip me with essential skills, insights and networks needed in the Business field so that I can follow my goal to become a business analyst. If successfully admitted to the BBA program at your university, I will cherish the opportunity given and improve myself everyday to consolidate the reputation of the university. I am really hopeful for my future at Prague University of Economics and Business.
+
+Sincerely,
+Your Name</p></div></section>
+
+<section class="sec"><h2>5. Luyện phỏng vấn cùng AI</h2>
+<h3>Các nhóm câu hỏi phỏng vấn</h3>
+<div style="overflow-x: auto"><table>
+<tr><th>Nhóm câu hỏi</th><th>Ví dụ</th></tr>
+<tr><td>Giới thiệu bản thân</td><td>Tell us about yourself.</td></tr>
+<tr><td>Động lực</td><td>Why did you choose this programme?</td></tr>
+<tr><td>Lựa chọn quốc gia</td><td>Why do you want to study in Czechia?</td></tr>
+<tr><td>Kiến thức chuyên ngành</td><td>What is inflation and why does it occur?</td></tr>
+<tr><td>Trải nghiệm cá nhân</td><td>Describe a challenge you have overcome.</td></tr>
+<tr><td>Tư duy phản biện</td><td>What are the advantages and risks of AI?</td></tr>
+<tr><td>Mục tiêu nghề nghiệp</td><td>Where do you see yourself in five years?</td></tr>
+</table></div>
+<div class="pr"><h3>Phỏng vấn thử cùng AI</h3><p>Hãy đóng vai giảng viên trong hội đồng tuyển sinh của trường [tên trường], ngành [tên ngành]. Tiến hành phỏng vấn tôi bằng tiếng Séc hoặc tiếng Anh, mỗi lần chỉ hỏi một câu. Đặt câu hỏi phản biện dựa trên câu trả lời của tôi. Sau 10 câu hỏi, đánh giá kiến thức, tư duy, khả năng diễn đạt, ngữ pháp và mức độ phù hợp với chương trình theo thang điểm 10.</p></div></section>
+
+<section class="sec"><h2>6. Cách làm bài luận cho các môn khối xã hội</h2>
+<div class="pr"><h3>Phần 1: Mở bài (Introduction) – công thức 3 bước</h3><ul style="margin:0;padding-left:20px"><li><b>Bối cảnh rộng (Hook/Background):</b> nêu một thực tế chung đang diễn ra trong xã hội hiện đại. Ví dụ: công nghệ đang thay đổi cách doanh nghiệp vận hành.</li><li><b>Thu hẹp vấn đề:</b> chỉ ra tầm quan trọng hoặc tác động trực tiếp của đối tượng nghiên cứu.</li><li><b>Luận điểm chính (Thesis Statement):</b> nêu rõ bài viết sẽ phân tích khía cạnh nào. Ví dụ: "This essay will explain the key ways technology is shaping businesses..."</li></ul></div>
+<div class="pr"><h3>Phần 2: Thân bài (Body Paragraphs) – chia theo các tiêu đề phụ</h3><p>Khác với bài thi viết tay, bài đăng web bắt buộc dùng các tiêu đề nhỏ (như Improving Productivity, Better Communication...) để người đọc dễ theo dõi. Mỗi mục lớn nên triển khai theo cấu trúc P-E-E-L:</p><ul style="margin:0;padding-left:20px"><li><b>Point (Luận điểm):</b> câu đầu tiên của đoạn khẳng định trực tiếp ý chính. Ví dụ: công nghệ giúp doanh nghiệp hoàn thành công việc nhanh hơn.</li><li><b>Explanation (Giải thích):</b> phân tích cơ chế hoạt động hoặc lý do tại sao điều đó xảy ra (nhờ AI, tự động hóa, dữ liệu lớn...).</li><li><b>Evidence/Example (Dẫn chứng thực tế):</b> đưa ra ví dụ cụ thể từ doanh nghiệp, số liệu hoặc nghiên cứu có thật để tăng độ tin cậy. Ví dụ: trang trại robot Spread ở Nhật, hệ thống gợi ý của Netflix, chiến lược của Airbnb/Uber.</li><li><b>Link (Liên kết):</b> chốt lại ý nghĩa của luận điểm đó đối với bức tranh chung của toàn bài.</li></ul></div>
+<div class="pr"><h3>Phần 3: Phản biện / Thách thức (Counter-argument / Challenges)</h3><ul style="margin:0;padding-left:20px"><li>Để bài nghị luận khối ngành xã hội đạt chiều sâu và tính khách quan, luôn cần một mục nhìn nhận mặt trái hoặc rào cản. Ví dụ: mục "Challenges and Opportunities" nhắc đến rủi ro bảo mật dữ liệu và nguy cơ mất việc làm.</li><li>Sau khi nêu thách thức, cần đưa ra giải pháp tổng quan (ví dụ: đầu tư vào an ninh mạng, đào tạo lại nhân sự).</li></ul></div>
+<div class="pr"><h3>Phần 4: Kết bài (Conclusion)</h3><ul style="margin:0;padding-left:20px"><li><b>Tóm tắt ý chính:</b> nhắc lại các luận điểm đã phân tích ở thân bài bằng cách diễn đạt khác (paraphrase).</li><li><b>Khẳng định lại quan điểm:</b> cân bằng giữa thách thức và cơ hội, nhấn mạnh cơ hội lớn hơn.</li><li><b>Thông điệp mở rộng (Take-away message):</b> một câu chốt mang tính định hướng tương lai, tạo ấn tượng đọng lại cho người đọc.</li></ul></div></section>
+</main>
+<section id="lienhe" style="background:var(--bg)"><div style="max-width:720px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-size:32px;color:var(--accent)">Nhận tư vấn</h2>
+<p style="margin:0;font-weight:500">Hãy viết yêu cầu, mong muốn, và ngân sách tài chính cụ thể nhất để mình có thể cung cấp lộ trình phù hợp!</p>
+<form id="cform" novalidate>
+<label class="f" for="c-name">Tên<input id="c-name" type="text" autocomplete="name"></label>
+<label class="f" for="c-mail">Email<input id="c-mail" type="email" autocomplete="email"></label>
+<label class="f" for="c-link">Link mạng xã hội (không bắt buộc)<input id="c-link" type="url"></label>
+<label class="f" for="c-msg">Bạn cần tư vấn chi tiết như thế nào?<textarea id="c-msg" rows="5"></textarea></label>
+<label style="display:flex;gap:10px;align-items:center;min-height:44px;font-size:14px"><input id="c-ok" type="checkbox" style="width:20px;height:20px;flex-shrink:0">Tôi đồng ý để Prague Dream xử lý thông tin này nhằm liên hệ tư vấn.</label>
+<p id="c-err" role="alert" style="margin:0;color:#C0392B;font-weight:500" hidden></p>
+<button class="btn" type="submit">Chuẩn bị nội dung gửi</button>
+</form>
+<div id="c-sent" class="sent" hidden><b>Nội dung đã sẵn sàng.</b><p style="margin:0">Gửi đến <b>haanhthu0501@gmail.com</b> qua email, hoặc dùng biểu mẫu Google Form bên dưới. Trang web chưa tự gửi thư thay bạn.</p><pre id="c-pre"></pre><button type="button" class="copy" id="c-copy">Sao chép nội dung</button><a class="btn2" id="c-mailto" href="#">Mở ứng dụng email</a></div>
+<a class="btn2" href="https://docs.google.com/forms/d/e/1FAIpQLScyuX-LD4riVy7MfMdv9Lo9D4_wIVWwagjWfYbU4mwkQnOuCA/viewform" target="_blank" rel="noopener">Điền biểu mẫu Google Form</a>
+<p style="margin:0;font-size:13px;color:var(--muted)">Thông tin gửi về haanhthu0501@gmail.com.</p>
+</div></section>
+<footer style="background:var(--green-dk);color:#D9EDE0"><div style="max-width:1160px;margin:0 auto;padding:48px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px">
+<div><div style="font-weight:700;font-size:20px;color:#FFFFFF">Prague Dream</div><div>Đồng hành du học Cộng hòa Séc</div></div>
+<div><div style="font-weight:700;color:#FFFFFF">Liên hệ</div>
+<div><a href="https://www.facebook.com/profile.php?id=100090745718196" target="_blank" rel="noopener" style="color:#D9EDE0">Facebook Page</a></div>
+<div><a href="https://www.facebook.com/" target="_blank" rel="noopener" style="color:#D9EDE0">Facebook cá nhân</a></div>
+<div>Điện thoại: 770 636 474</div><div>Email: haanhthu0501@gmail.com</div></div>
+<div><div style="font-weight:700;color:#FFFFFF">Thông tin</div><div>Chính sách bảo mật</div></div>
+</div></footer>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+$$('.dd-btn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=d.classList.contains('open');$$('.dd').forEach(function(x){x.classList.remove('open');$('.dd-btn',x).setAttribute('aria-expanded','false')});if(!o){d.classList.add('open');b.setAttribute('aria-expanded','true')}})});
+document.addEventListener('click',function(){$$('.dd').forEach(function(x){x.classList.remove('open');$('.dd-btn',x).setAttribute('aria-expanded','false')})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')$$('.dd').forEach(function(x){x.classList.remove('open')})});
+function copyText(t,btn){var done=function(){var o=btn.textContent;btn.textContent='Đã sao chép';setTimeout(function(){btn.textContent=o},1800)};
+ function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(ta)}
+ try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}}
+$$('.pr,.mail').forEach(function(b){var btn=document.createElement('button');btn.type='button';btn.className='copy';btn.textContent='Sao chép';b.appendChild(btn);btn.addEventListener('click',function(){var c=b.cloneNode(true);var x=c.querySelector('.copy');if(x)x.remove();copyText(c.innerText||c.textContent,btn)})});
+var f=$('#cform');if(f){f.addEventListener('submit',function(e){e.preventDefault();var n=$('#c-name').value.trim(),m=$('#c-mail').value.trim(),l=$('#c-link').value.trim(),t=$('#c-msg').value.trim(),err=$('#c-err');
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)||!t){err.textContent='Hãy nhập tên, email hợp lệ và nội dung cần tư vấn.';err.hidden=false;return}
+ if(!$('#c-ok').checked){err.textContent='Hãy đồng ý để Prague Dream xử lý thông tin liên hệ.';err.hidden=false;return}
+ err.hidden=true;var body='Tên: '+n+'\nEmail: '+m+'\nMạng xã hội: '+(l||'Không có')+'\n\nNội dung cần tư vấn:\n'+t;
+ $('#c-pre').textContent=body;$('#c-mailto').href='mailto:haanhthu0501@gmail.com?subject='+encodeURIComponent('Yêu cầu tư vấn từ '+n)+'&body='+encodeURIComponent(body);$('#c-sent').hidden=false;
+ $('#c-copy').onclick=function(){copyText(body,$('#c-copy'))}})}
+var G=window.__logic;if(G){var C=new G();var out=$('[data-prompt]');
+ var render=function(){var v=C.renderVals();out.textContent=v.prompt};
+ $$('[data-k]').forEach(function(el){var k=el.getAttribute('data-k');el.value=C.state[k]||'';el.addEventListener('input',function(){var o={};o[k]=el.value;C.state[k]=el.value;render()})});render()}
+})();
+</script>
+</body>
+</html>
