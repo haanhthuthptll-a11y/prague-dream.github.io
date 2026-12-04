@@ -36,6 +36,7 @@ main,section,div{min-width:0}
 .btn{display:flex;align-items:center;justify-content:center;min-height:52px;border:0;border-radius:8px;background:var(--green);color:#FFFFFF;font:inherit;font-weight:700;cursor:pointer;padding:0 20px}
 .btn2{display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid var(--accent);border-radius:8px;font-weight:500;padding:0 16px}
 .sent{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.sent[hidden]{display:none}
 .sent pre{white-space:pre-wrap;margin:0;font:inherit}
 footer a{text-decoration:underline}
 @media (max-width:720px){
@@ -46,6 +47,47 @@ footer a{text-decoration:underline}
  h1{font-size:30px!important;line-height:1.25!important}
  h2{font-size:24px!important}
 }
+
+.crumb{background:var(--tint);border-bottom:1px solid var(--line);font-size:14px}
+.crumb ol{max-width:1160px;margin:0 auto;padding:8px 24px;list-style:none;display:flex;flex-wrap:wrap;gap:2px 8px;color:var(--muted)}
+.crumb li+li::before{content:"/";margin-right:8px;color:var(--line-strong)}
+.crumb a{min-height:32px;display:inline-flex;align-items:center}
+.site-footer{background:var(--green-dk);color:#D9EDE0}
+.site-footer a{color:#D9EDE0;text-decoration:none;display:block;padding:6px 0}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.foot{max-width:1160px;margin:0 auto;padding:56px 24px 32px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:32px}
+.foot h3{margin:0 0 8px;font-size:15px;color:#fff}
+.foot p{margin:8px 0 0;max-width:34ch}.foot span{display:block;padding:6px 0}
+.fb{font-weight:700;font-size:22px;color:#fff}
+.copy-line{max-width:1160px;margin:0 auto;padding:20px 24px 32px;border-top:1px solid #2C5A44;font-size:13px;color:#A9C9B6}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
+.hero{background:var(--green);color:#fff}
+.hero .in{max-width:1160px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero .eyebrow{color:var(--mint)}
+.hero h1{margin:0;font-size:46px;line-height:1.2;text-wrap:balance}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid #4E8A6E;border-radius:999px;color:#E6F2EA;font-size:14px}
+.chips a:hover{background:#1F7A52;color:#fff}
+.sec{max-width:1160px;margin:0 auto;padding:72px 24px}
+.sec h2{margin:6px 0 0;font-size:34px;line-height:1.25;color:var(--accent);text-wrap:balance}
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:32px;list-style:none;padding:0}
+.help a{display:block;height:100%;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;color:var(--fg);transition:border-color .15s,transform .15s}
+.help a:hover{border-color:var(--accent2);transform:translateY(-2px)}
+.help .n{font-weight:700;color:var(--accent2);font-size:14px}
+.help h3{margin:6px 0 6px;font-size:19px;color:var(--accent)}
+.help p{margin:0;color:var(--muted);font-size:15px}
+.stats{display:flex;gap:16px;flex-wrap:wrap}
+.stat{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--accent)}
+.stat span{font-size:14px;color:var(--muted)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin:32px 0 0;padding:0;list-style:none}
+.steps a{display:flex;gap:16px;align-items:center;min-height:84px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:var(--fg)}
+.steps a:hover{border-color:var(--accent2)}
+.steps li{counter-increment:s}
+.steps a::before{content:counter(s);flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps b{display:block;color:var(--accent)}.steps small{color:var(--muted);font-size:14px}
+@media (max-width:900px){.foot{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot{grid-template-columns:1fr}.hero h1{font-size:30px}.sec{padding:48px 24px}.sec h2{font-size:26px!important}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 h2{color:var(--accent);font-size:22px;margin:0}p{margin:0}</style>
 </head>
@@ -53,7 +95,7 @@ h2{color:var(--accent);font-size:22px;margin:0}p{margin:0}</style>
 <header class="site-header"><nav class="nav" aria-label="Menu chính"><a class="brand" href="index.html">Prague Dream</a><div class="links">
 <a href="index.html">Trang chủ</a>
 <div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Học tập ▾</button><div class="dd-menu"><a href="cu-nhan.html">Bậc cử nhân</a><a href="thac-si.html">Bậc thạc sĩ</a><a href="tien-si.html">Nghiên cứu sinh tiến sĩ</a><a href="bang-tuong-duong.html">Bằng cấp tương đương</a></div></div><div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Visa ▾</button><div class="dd-menu"><a href="visa-dat-lich.html">Đặt lịch không mất phí</a><a href="visa-ho-so.html">Chuẩn bị hồ sơ</a><a href="visa-theo-doi.html">Theo dõi hồ sơ</a></div></div><div class="dd"><button type="button" class="dd-btn" aria-expanded="false">Việc làm ▾</button><div class="dd-menu"><a href="viec-lam.html">Các trang tìm việc</a><a href="viec-lam-cv.html">Cách làm CV</a><a href="viec-lam-thu.html">Viết thư giới thiệu</a><a href="viec-lam-thuong-hieu.html">Thương hiệu cá nhân</a></div></div>
-<a href="huong-dan.html">Hướng dẫn chi tiết</a><a href="sinh-vien.html">Sinh viên nổi bật</a><a class="cta-nav" href="#lienhe">Nhận tư vấn</a></div></nav></header>
+<a href="huong-dan.html">Hướng dẫn chi tiết</a><a href="sinh-vien.html">Sinh viên nổi bật</a><a class="cta-nav" href="#lienhe">Nhận lộ trình</a></div></nav></header><nav class="crumb" aria-label="Đường dẫn"><ol><li><a href="index.html">Trang chủ</a></li><li><span>Visa</span></li><li><span aria-current="page">Theo dõi hồ sơ</span></li></ol></nav>
 <div style="background: var(--green); color: #FFFFFF"><div style="max-width: 1160px; margin: 0 auto; padding: 56px 24px"><div>Visa</div><h1 style="margin: 0; font-size: 40px">Theo dõi hồ sơ</h1></div></div>
 <main style="max-width: 880px; margin: 0 auto; padding: 48px 24px">
 <section style="border: 1px solid var(--line); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><h2>Theo dõi tình trạng hồ sơ</h2>
@@ -75,14 +117,11 @@ h2{color:var(--accent);font-size:22px;margin:0}p{margin:0}</style>
 <a class="btn2" href="https://docs.google.com/forms/d/e/1FAIpQLScyuX-LD4riVy7MfMdv9Lo9D4_wIVWwagjWfYbU4mwkQnOuCA/viewform" target="_blank" rel="noopener">Điền biểu mẫu Google Form</a>
 <p style="margin:0;font-size:13px;color:var(--muted)">Thông tin gửi về haanhthu0501@gmail.com.</p>
 </div></section>
-<footer style="background:var(--green-dk);color:#D9EDE0"><div style="max-width:1160px;margin:0 auto;padding:48px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px">
-<div><div style="font-weight:700;font-size:20px;color:#FFFFFF">Prague Dream</div><div>Đồng hành du học Cộng hòa Séc</div></div>
-<div><div style="font-weight:700;color:#FFFFFF">Liên hệ</div>
-<div><a href="https://www.facebook.com/profile.php?id=100090745718196" target="_blank" rel="noopener" style="color:#D9EDE0">Facebook Page</a></div>
-<div><a href="https://www.facebook.com/" target="_blank" rel="noopener" style="color:#D9EDE0">Facebook cá nhân</a></div>
-<div>Điện thoại: 770 636 474</div><div>Email: haanhthu0501@gmail.com</div></div>
-<div><div style="font-weight:700;color:#FFFFFF">Thông tin</div><div>Chính sách bảo mật</div></div>
-</div></footer>
+<footer class="site-footer"><div class="foot"><div class="foot-brand"><div class="fb">Prague Dream</div><p>Đồng hành cùng sinh viên Việt Nam từ chọn trường, hồ sơ, visa đến việc làm tại Cộng hòa Séc.</p></div>
+<div><h3>Học tập</h3><a href="cu-nhan.html">Bậc cử nhân</a><a href="thac-si.html">Bậc thạc sĩ</a><a href="tien-si.html">Nghiên cứu sinh tiến sĩ</a><a href="bang-tuong-duong.html">Bằng cấp tương đương</a></div>
+<div><h3>Khám phá</h3><a href="visa-dat-lich.html">Visa</a><a href="viec-lam.html">Việc làm</a><a href="huong-dan.html">Hướng dẫn chi tiết</a><a href="sinh-vien.html">Sinh viên nổi bật</a></div>
+<div><h3>Liên hệ</h3><a href="https://www.facebook.com/profile.php?id=100090745718196" target="_blank" rel="noopener">Facebook Page</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook cá nhân</a><span>Điện thoại: 770 636 474</span><span>haanhthu0501@gmail.com</span></div></div>
+<div class="copy-line">© 2026 Prague Dream. Thông tin chỉ mang tính tham khảo, hãy đối chiếu với nguồn chính thức của trường và đại sứ quán.</div></footer>
 
 <script>
 (function(){
